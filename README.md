@@ -2,8 +2,7 @@
 
 ## Live Demo
 
-**Deployed Application:** https://medi-mind-r1rqd4dv6-dharanis-projects-5f443230.vercel.app
-
+**Deployed Application:** https://medimind-uhpt.vercel.app/
 
 MediMind is an AI-assisted healthcare application designed to help users explore health information and understand medical documents through a conversational interface.
 
