@@ -42,7 +42,7 @@ if not api_key:
     raise ValueError("GROQ_API_KEY not found in environment variables. Please check your .env file.")
 
 llm = ChatGroq(
-    model="llama-3.1-8b-instant",
+    model=model="openai/gpt-oss-20b",
     api_key=api_key,
 )
 
